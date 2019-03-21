@@ -21,3 +21,14 @@ Vad gick mindre bra?
 
 Vad ska jag göra nästa gång?
 • Fortsätta att koda på min sida. Jag är klar med startsidan och delsidan "om oss" och har dessutom gjort bilder till dem. Så nästa gång ska jag göra bilder till herrkläder, barnkläder, markuskläder och damkläder (mina andra delsidor) och försöka bli helt klar med dem.
+
+21/3-2019
+
+Vad gick bra? 
+• Idag blev jag klar med delsidan "kundvagn". Den fungerar dock inte men den visar hur den skulle sett ut ifall den skulle fungerat. Denna delsida sida blev jag helt klar med. Jag blev dessutom klar med alla andra delsidor också som skall ha damkläder, herrkläder och markuskläder.
+
+Vad gick mindre bra?
+• På gränssnittsdesignen i tisdags fungerade inte mitt adobe xd så Emil Willbas bad mig ta bort alla mina adobeprogram och installera om adobe xd. Detta gick bra, dock gjorde det att mitt photoshop försvann och jag kan inte ladda ner det igen. Jag frågade även dig om hjälp men du kunde inte heller hjälpa mig ladda ner det så jag kunde tyvärr inte redigera några bilder alls idag. Så istället för att lägga fokuset på att redigera bilder idag blev gjorde jag mina andra delsidor, dock utan bilder på produkterna eftersom jag inte kunde använda photoshop. 
+
+Vad ska jag göra nästa gång?
+• Nästa gång ska jag förhoppningsvis ha fått ner photoshop på min dator igen. Jag skall då lägga in bilder på alla mina delsidor. Jag skall dessutom få min sida att fungera på desktop. För just nu fungerar den bara för mobilen.
