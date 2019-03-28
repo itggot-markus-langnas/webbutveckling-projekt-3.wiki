@@ -32,3 +32,14 @@ Vad gick mindre bra?
 
 Vad ska jag göra nästa gång?
 • Nästa gång ska jag förhoppningsvis ha fått ner photoshop på min dator igen. Jag skall då lägga in bilder på alla mina delsidor. Jag skall dessutom få min sida att fungera på desktop. För just nu fungerar den bara för mobilen.
+
+28/3-19
+
+Vad gick bra?
+• Idag lyckades jag hela min sida att fungera till desktop. Nu fungerar alltså sidan till både mobilen och desktop.
+
+Vad gick mindre bra?
+• Jag lyckades inte bli helt klar med mina bilder till alla delsidor. Att få sidan från mobil till desktop tog längre tid än vad jag trodde. Jag stötte på ett problem när jag gjorde om min kundvagnssida till desktop. Jag ville i min kundvagnssida att när man är på mobilen så skall det vara en cirkel med ett kryss i när man vill ta bort en produkt och ifall man är på datorn så ville jag ha en knapp där det stod "remove" istället. Detta hade jag ingen aning om hur man gjorde. Jag kom sedan på att man kunde skriva in båda texterna i sin html och sen sätta visibility: visible/hidden. 
+
+Vad ska jag göra nästa gång?
+• Jag tänker hinna klart med alla mina bilder idag, hinner jag inte det så gör jag det imorgon istället. Efter detta är jag helt klar med min sida.
