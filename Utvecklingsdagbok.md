@@ -43,3 +43,13 @@ Vad gick mindre bra?
 
 Vad ska jag göra nästa gång?
 • Jag tänker hinna klart med alla mina bilder idag, hinner jag inte det så gör jag det imorgon istället. Efter detta är jag helt klar med min sida.
+
+29/3-19
+Vad gick bra?
+• Nu blev jag precis helt klar med min sida, alla bilder är där de ska och allt fungerar precis så som jag vill.
+
+Vad gick mindre bra?
+• Jag stötte på ett problem i min html-kod, jag ville ändra storleken på alla mina bilder  í min desktopversion. Detta löste jag genom att göra en ny div class som hette "box2" istället för box som jag använder mig av i min mobilversion.
+
+Vad ska jag göra nästa gång?
+• Ingenting, för nu är jag helt klar med allting!
